@@ -27,7 +27,7 @@ As imagens abaixo mostram o sistema em execução.
 |---|---|
 | ![Painel principal](docs/screenshot-dashboard.png) | ![Veículos](docs/screenshot-veiculos.png) |
 
-| Aluguéis | Relatório de clientes |
+| Aluguéis | Relatório de locações |
 |---|---|
 | ![Aluguéis](docs/screenshot-alugueis.png) | ![Relatório](docs/screenshot-relatorio.png) |
 
@@ -55,7 +55,7 @@ As imagens abaixo mostram o sistema em execução.
 ## Tech stack
 
 - **Back-end:** PHP 8 (procedural) + MySQLi
-- **Banco de dados:** MySQL / MariaDB
+- **Banco de dados:** MySQL
 - **Front-end:** HTML5 + CSS3
 - **Dev:** XAMPP
 
