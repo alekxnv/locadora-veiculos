@@ -1,0 +1,12 @@
+# Ambiente
+.vscode/
+.idea/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Dependências (caso adicione Composer no futuro)
+vendor/
+composer.lock
